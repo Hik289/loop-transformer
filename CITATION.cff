@@ -5,6 +5,7 @@ type: software
 version: 0.1.0
 date-released: 2026-11-07
 authors:
-  - name: "Hik289"
+  - given-names: Xinyuan
+    family-names: Song
 repository-code: "https://github.com/Hik289/loop-transformer"
 url: "https://github.com/Hik289/loop-transformer"
